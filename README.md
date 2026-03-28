@@ -103,9 +103,6 @@ Ao final do README.md, inclua obrigatoriamente:
 ## 🤖 Prompt utilizado na IA
 (Repita exatamente este prompt utilizado)
 
-## Kensei 🥷
-@iranyassis
-
 Diferencial:
 Inclua elementos que destaquem o projeto, como:
 - mentalidade de segurança
